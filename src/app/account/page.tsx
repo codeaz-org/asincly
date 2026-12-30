@@ -9,6 +9,7 @@ import { Logo } from "@/components/logo";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, Pill, SectionTitle } from "@/components/ui/card";
 import { FieldLabel, Input } from "@/components/ui/field";
+import { SubmitButton } from "@/components/ui/submit-button";
 import { db } from "@/db";
 import { withUser } from "@/db/with-user";
 import { members, organizations, recordings, teams, users } from "@/db/schema";
@@ -66,9 +67,9 @@ export default async function AccountPage() {
                     ))}
                   </datalist>
                 </div>
-                <Button type="submit" variant="primary" size="lg">
+                <SubmitButton variant="primary" size="lg">
                   Save
-                </Button>
+                </SubmitButton>
               </form>
             </Card>
           </section>
@@ -92,7 +93,7 @@ export default async function AccountPage() {
                   </span>
                 </label>
                 <p className="text-xs text-soft">Sign-in links and billing emails always arrive. Everything shows in the app either way.</p>
-                <Button type="submit">Save</Button>
+                <SubmitButton>Save</SubmitButton>
               </form>
             </Card>
           </section>
@@ -111,7 +112,7 @@ export default async function AccountPage() {
                     </span>
                   </span>
                 </label>
-                <Button type="submit">Save</Button>
+                <SubmitButton>Save</SubmitButton>
               </form>
             </Card>
           </section>

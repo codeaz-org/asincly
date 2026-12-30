@@ -6,8 +6,8 @@ import { Footer } from "@/components/footer";
 import { Inbox } from "@/components/inbox";
 import { BottomNav, DesktopTabs } from "@/components/shell/nav";
 import { TeamSwitcher, UserMenu } from "@/components/shell/menus";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/field";
+import { SubmitButton } from "@/components/ui/submit-button";
 import { withUser } from "@/db/with-user";
 import { users } from "@/db/schema";
 import { setName } from "@/lib/actions/onboarding";
@@ -119,7 +119,7 @@ export async function AppShell(props: Props) {
             </label>
             <div className="flex gap-2 w-full sm:w-auto">
               <Input id="shell-name" name="name" required placeholder="Your name" className="h-10 sm:w-56" />
-              <Button type="submit" variant="primary">Save</Button>
+              <SubmitButton variant="primary">Save</SubmitButton>
             </div>
           </form>
         </div>

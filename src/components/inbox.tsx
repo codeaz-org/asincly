@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { AtSign, Bell, CircleAlert, Hand, MessageCircle, SmilePlus, Sparkles, Sunrise, Check } from "lucide-react";
 import { markAllRead, markRead } from "@/lib/actions/notifications";
-import { Button } from "@/components/ui/button";
+import { SubmitButton } from "@/components/ui/submit-button";
 import { PopoverContent, PopoverRoot, PopoverTrigger } from "@/components/ui/menu";
 import { LogoMark } from "@/components/brand/mark";
 
@@ -48,9 +48,9 @@ export function Inbox({ items, unread }: { items: InboxItem[]; unread: number })
           <span className="kicker">Inbox</span>
           {unread > 0 && (
             <form action={markAllRead}>
-              <Button type="submit" variant="ghost" size="sm" className="h-7 -mr-2">
+              <SubmitButton variant="ghost" size="sm" className="h-7 -mr-2">
                 <Check /> Mark all read
-              </Button>
+              </SubmitButton>
             </form>
           )}
         </header>

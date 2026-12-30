@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/brand/mark";
-import { Button } from "@/components/ui/button";
+import { SubmitButton } from "@/components/ui/submit-button";
 import { acceptInvitation, declineInvitation, listMyInvitations } from "@/lib/actions/invitations";
 import { getMemberships, requireUser } from "@/lib/session";
 
@@ -42,11 +42,11 @@ export default async function InvitesPage({ searchParams }: { searchParams: Prom
                 <div className="flex gap-2">
                   <form action={acceptInvitation}>
                     <input type="hidden" name="id" value={i.id} />
-                    <Button type="submit" variant="primary">Join {i.team}</Button>
+                    <SubmitButton variant="primary">Join {i.team}</SubmitButton>
                   </form>
                   <form action={declineInvitation}>
                     <input type="hidden" name="id" value={i.id} />
-                    <Button type="submit" variant="ghost">Decline</Button>
+                    <SubmitButton variant="ghost">Decline</SubmitButton>
                   </form>
                 </div>
               </li>

@@ -5,8 +5,8 @@ import { MailCheck } from "lucide-react";
 import { auth, signIn } from "@/auth";
 import { LogoMark } from "@/components/brand/mark";
 import { Logo } from "@/components/logo";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/field";
+import { SubmitButton } from "@/components/ui/submit-button";
 
 export const metadata = { title: "Sign in" };
 
@@ -116,9 +116,9 @@ export default async function SignInPage({
                     Work email
                   </label>
                   <Input id="email" name="email" type="email" required autoFocus autoComplete="email" placeholder="you@company.com" />
-                  <Button type="submit" variant="primary" size="lg" className="w-full">
+                  <SubmitButton variant="primary" size="lg" className="w-full">
                     Email me a link
-                  </Button>
+                  </SubmitButton>
                 </form>
 
                 {hasGoogle && (
@@ -134,9 +134,9 @@ export default async function SignInPage({
                         await signIn("google", { redirectTo });
                       }}
                     >
-                      <Button type="submit" variant="secondary" size="lg" className="w-full">
+                      <SubmitButton variant="secondary" size="lg" className="w-full">
                         Continue with Google
-                      </Button>
+                      </SubmitButton>
                     </form>
                   </>
                 )}
